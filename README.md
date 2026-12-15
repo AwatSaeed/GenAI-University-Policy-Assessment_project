@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository contains research work completed as a **Senior Research Associate (Postdoctoral Researcher)** at the **University of East Anglia (UEA), Norwich, UK**, as part of the **BRA(AI)N Project**.
+This repository contains research work completed as a **Senior Research Associate (Postdoctoral Researcher)** at the **University of East Anglia (UEA), Norwich, UK**, as part of the **BRA(AI)N Project**  (https://github.com/theBRAAINproject).
 
 **Project Duration:** December 2025 – March 2026
 The research focused on building trustworthy and reproducible evaluation frameworks for **Large Language Models (LLMs)**, with an emphasis on **LLM-as-a-Judge**, AI governance, and policy evaluation.
